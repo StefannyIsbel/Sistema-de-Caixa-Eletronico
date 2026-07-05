@@ -1,0 +1,126 @@
+body{
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+}
+
+.corpoCompleto{
+    background-color: #F5F7FA;
+    min-height: 100vh;
+    display: flex;
+    
+    display: flex;
+    flex-direction: column;
+}
+.cabeçalho{
+    background-color:rgb(90, 156, 112);
+    width: 1550px;
+    height: 100px;
+    display: flex;
+    
+    gap: 20px;
+}
+.cabeçalho img{
+    width: 100px;
+    height: 100px;
+}
+.titulo1{
+    color: white;
+}
+.titulo2{
+
+    transform: translate(-50%, -50%);
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    margin-left: 170px;
+    margin-top: 30px;
+    margin-bottom: 0px;
+}
+.div2{
+    background-color: white;
+    width: 600px;
+    height: 580px;
+    border-radius: 25px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    
+}
+
+img{
+    height: 80px;
+    width: 80px;
+    margin-top: 0px;
+    margin-left: 20px;
+    border-radius: 50px;
+}
+
+
+.text{
+    margin-left: 80px;
+    margin-top: 0px;
+}
+
+input{
+    width: 380px;
+    height: 40px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+
+    padding-left: 12px;
+
+    font-size: 18px;
+    font-family: "Oswald", sans-serif;
+
+    outline: none;
+}
+.botao1{
+    margin-top: 50px;
+}
+
+#botao{
+    width: 400px;
+    height: 50px;
+
+    background-color:rgb(90, 156, 112);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#botao:hover{
+    background-color: rgb(90, 156, 112);
+}
+
+.button1{
+    margin-top: 30px;
+}
+
+.tit{
+    margin-top: 10px;
+}
+.voltar{
+    margin-top: 20px;
+    margin-left: 800px;
+    
+}
+.text2{
+    font-size: 20px;
+    color: white;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.erro{
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}

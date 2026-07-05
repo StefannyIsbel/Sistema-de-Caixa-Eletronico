@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="cadrasto.css">
+</head>
+<body>
+    <div class="corpoCompleto">
+        <div class="cabeçalho">
+            <img src="img1.png" alt="">
+            <div class="tit">
+                <h1 class="titulo1">SISTEMA BANCÁRIO</h1>
+            </div>
+            <div class="voltar">
+                <h2 class="text2"><a href="pagPrincipal.html">Voltar para o login</a></h2>
+            </div>
+            
+        </div>
+        <div class="div2">
+            <div class="text">
+                <h2 class="titulo2"><strong>Criar nova conta</strong></h2>
+                <p>Nome do titular</p>
+                <input id="nome" type="text" placeholder="EX: João da Silva">
+                <p id="erroNome" class="erro"></p>
+
+                <p>Número da conta</p>
+                <input id="numero" type="number" placeholder="EX: 1001">
+                <p id="erroNumero" class="erro"></p>
+
+                <p>Senha</p>
+                <input id="senha" type="number" placeholder="EX: Digite sua senha">
+                <p id="erroSenha" class="erro"></p>
+
+                <p>Saldo inicial(R$)</p>
+                <input id="saldo" type="number" placeholder="EX: 500,00">
+                <p id="erroSaldo" class="erro"></p>
+
+                 <div class="button1">
+                    <button id="botao">Cadrastar</button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+        const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+        const senhaDigitado = document.querySelector("#senha");
+        const numeroDigitado = document.querySelector("#numero");
+        const nomeDigitado = document.querySelector("#nome");
+        const saldoDigitado = document.querySelector("#saldo");
+
+        const botao = document.querySelector("#botao");
+
+        const erroNome = document.querySelector("#erroNome");
+        const erroNumero = document.querySelector("#erroNumero");
+        const erroSenha = document.querySelector("#erroSenha");
+        const erroSaldo = document.querySelector("#erroSaldo");
+
+        botao.addEventListener("click", () => {
+
+            // Limpa as mensagens de erro
+            erroNome.textContent = "";
+            erroNumero.textContent = "";
+            erroSenha.textContent = "";
+            erroSaldo.textContent = "";
+
+            const nome = nomeDigitado.value.trim();
+            const numero = Number(numeroDigitado.value);
+            const senha = senhaDigitado.value;
+            const saldo = Number(saldoDigitado.value);
+
+            // Verifica se o nome foi preenchido
+            if (nome === "") {
+                erroNome.textContent = "Digite o nome do titular.";
+                return;
+            }
+
+            // Verifica se o número da conta foi preenchido
+            if (numeroDigitado.value === "") {
+                erroNumero.textContent = "Digite o número da conta.";
+                return;
+            }
+
+            // Verifica se a senha foi preenchida
+            if (senha === "") {
+                erroSenha.textContent = "Digite a senha.";
+                return;
+            }
+
+            // Verifica se o saldo foi preenchido
+            if (saldoDigitado.value === "") {
+                erroSaldo.textContent = "Digite o saldo inicial.";
+                return;
+            }
+
+            // Verifica se o número da conta já existe
+            const numeroExiste = usuarios.find(usuario => {
+                return usuario.numero === numero;
+            });
+
+            if (numeroExiste) {
+                erroNumero.textContent = "Este número de conta já existe.";
+                return;
+            }
+
+            // Verifica se a senha já existe
+            const senhaExiste = usuarios.find(usuario => {
+                return usuario.senha === Number(senha);
+            });
+
+            if (senhaExiste) {
+                erroSenha.textContent = "Esta senha já está sendo utilizada.";
+                return;
+            }
+
+            // Verifica se a senha possui exatamente 4 dígitos
+            if (senha.length !== 4) {
+                erroSenha.textContent = "A senha deve conter exatamente 4 números.";
+                return;
+            }
+
+            // Adiciona o novo usuário
+            usuarios.push({
+                nome: nome,
+                numero: Number(numero),
+                senha: Number(senha),
+                saldo: Number(saldo)
+            });
+
+            // Salva no Local Storage
+            localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+            alert("Conta criada com sucesso!");
+
+            // Volta para a página de login
+            window.location.href = "pagPrincipal.html";
+            console.log(usuarios);
+
+        });
+    </script>
+</body>
+</html>

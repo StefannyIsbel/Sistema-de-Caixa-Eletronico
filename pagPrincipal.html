@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="corpoCompleto">
+
+        <div class="cabeçalho">
+            <div class="imag1">
+                <img src="img1.png"  alt="">
+            </div>
+        
+            <h1 class="titulo">SISTEMA BANCÁRIO</h1>
+            <div class="sub">
+                <p class="Subtitulo"><strong>Seu banco, Sua Confiança</strong></p>
+            </div>
+            <div class="center">
+                <p class="textcenter">Segurança</p>
+                <p class="textcenter"> Praticidade</p>
+                <p class="textcenter">Facilidade</p>
+            </div>
+        </div>
+
+        <div class="div1">
+
+            <h2 class="titulo2">Acesse sua conta</h2>
+
+            <div class="inputs">
+
+                <p class="text1">Número da conta:</p>
+                <input type="number" id="numero" placeholder="Ex: 1001">
+
+                <div class="inputsenha">
+                    <p class="text1">Senha:</p>
+                    <input type="password" id="senha" placeholder="Digite sua senha">
+                </div>
+
+                <div class="botao1">
+                    <button id="botao">Entrar</button>
+                    <div class="Nãotem">
+                        <p class="conta">Não tem uma conta? <a href="cadrasto.html" class="linkCadastro"> Criar conta</a></p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</body>
+<script>
+    const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+const senhaDigitado = document.querySelector("#senha");
+const numeroDigitado = document.querySelector("#numero");
+const botao = document.querySelector("#botao");
+
+botao.addEventListener("click", () => {
+
+    const conta = usuarios.find(usuario => {
+        return usuario.numero === Number(numeroDigitado.value) &&
+               usuario.senha === Number(senhaDigitado.value);
+    });
+
+    if (conta) {
+        localStorage.setItem("usuarioLogado", JSON.stringify(conta));
+        
+        window.location.href = "resumodeconta.html";
+    } else {
+        alert("Número da conta ou senha incorretos!");
+    }
+
+});
+
+    
+</script>
+</html>

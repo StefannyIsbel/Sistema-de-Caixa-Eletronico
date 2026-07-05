@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="conta.css">
+</head>
+<body>
+    <div class="corpoCompleto">
+        <div class="cabeçalho">
+            <img class="iimg" src="img1.png" alt="">
+            <div class="tit">
+                <h1 class="titulo1">SISTEMA BANCÁRIO</h1>
+            </div>
+            <div id="bem" class="bem">
+                <p id="bemVindo" class="bemVindo"><strong></strong></p>
+            </div>
+            <div class="voltar">
+                <h2 class="text2"><a href="pagPrincipal.html">Sair</a></h2>
+            </div>
+            
+        </div>
+        <div class="todo">
+            <div class="menu">
+                <div class="div11" id="btnResumo">
+                     <img class="imagmenu" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAABjElEQVR4nO2Xv0oDQRCHR7EStNFCH0AbrS0ErXwACdjaWQshyf2+vcC2voKvIL6BjY1gbaNPYGOjYOEfUFm8YNAERc7L5twPBu7Y5W6+vZkhMUv8M7z3UyFsnAG2JV2GCNc2bjjn1iSdAq+f4jzLsk2LHUnLwDHwEhKXdA3shSiuX4u147DXYqPZbM4DB8BDkex9uG+32zO9Pd77aUkZcFtIPgOHrVZrYbTZ20dyku4KgafvkpM0N0jaez87CoFJ59xuX7mEOOl0Ois/fUa3210CjnplCNwA+5VNOElbwEV/AwMbZQ0GSVeSdsxsotzMK3rhoAPKypxwxSSqpAT8kJIFVkufRFU0pf80RH414YY9xDm3aBXTLA5T0uOPD/NPPusoylvvv4d6jXyW5/m6RUae5+sht748L79s6vsKDYscoNHLd9Di4IVIIYlEBkmkjiJ8/edXalgSsX9aWjFAEokMUrPXUSQGSCKRQRKpY7NTF5EYIIlEBkkkMkgikUESGTcRxiystiKJhJXKG13ymEdh5w9pAAAAAElFTkSuQmCC" alt="top-menu" altura="30px" largura="30px">
+                     <p class="menutext"><strong>Resumo</strong></p>
+                </div>
+                <div class="div12" id="btnDepositar">
+                    <img class="imagmenu" src="data:image/png;base64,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" alt="money-box--v1" largura="1px" altura="1px">
+                    <p class="menutext"><strong>Depositar</strong></p>
+                </div>
+                <div class="div12" id="btnSacar">
+                    <img class="imagmenu" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAAsTAAALEwEAmpwYAAAG6klEQVR4nO1baWxVRRQeDKJxF8Vq3BUVo4mKcZfEJaIxxuUHSIn4w6WaSKNQ+ub75jadRkMDkhhxQ8QYDMSlFKKJgonRiKAISIzyyx/iAmFRUdkMyFJz2nPJpL7Xd+/ra9992C+56e17M+fNnHvmnO+cmWvMAAYwgAFUEI2NjccCqAXwGslVAH4l+Y9ccg9gpX43TtqaQwXOudNIzgKwi2RHkkvbzgEw3FQr6uvrjyD5NMmdwcTWkGy21t5EckRDQ8PRcsm9ftasbWJliIVME1mmmjBlypRTSX6pkzgAYEFTU9NFSftLW5Lt0lcV9wXJGlMNIHkpgF904Oucc9eWKiuKoutJ/qiK/FlkmyyDZE0w+eUNDQ2n9FYmgJMAfBooIZuW4L0/MjD7pd77IWWUPURkxorNpE9gl8PrNPvJkyefnKSPrG2ZUEL5w0S2KrjVZDDU7RSnlWbNx94+pU8Qp7oHwHkmKyA5S5/+gmJtoyg6Uz389iDcyf2iJJECwELtM9tkiOHtkidTbAIyeQBbeyBAW3O53Bk9ycjlchdr+53e+2NMpQGgNiY5xdrqk5fBfxhOVO4BLNbv2hL85jfadqypNNDF32UwzcXaxmYfTz50gro0RJHbEshp0bavmkqD5CoZjFDZtAro7gRJLgPweTE51tpbtO9XptIg+Zs+jQsTtF2kbRfHTzxNFOhGlaXvFlNpANgjg0mSwsrACzjBxFFAIL+l/XabalKAQMxfHJ2s9VKiQOYUwBRLoBDSRoGsLYGVOpib01LfUqNA7AQBrDDVHAYZOMHAKf5VbWFwXAoilDcK6P0S/b89KRECMMZUExVuKhwFDjrBpqamC5JQYQA7pJxmsgCSc5I+vXxRQO/bi00+tKLMJEMCqd5qAfOApKwmIdISIZI3xOEviqJzTZZAcpoOTmp4wxL2SUR9g4LIT2oxU03WUF9ff4RWb/ukJCaKUtnLyim7rJCCpRYuO2t35ShgVk1RNIaUrgMlrEvjE/Kt+djsRWYul7vEVAPYVR5fHmyMLJTwlbS/hrrY23eafTlK7JXYGmuNkyW1CCEwLUplR0hJSy7dGpPPWoJqT4cWP6dmds0ngVRvJWaHe4QJNkd3SJ/MhbreQJ/0WOHvUsmRTE6fsFjIFv1MdpHHVJzhee8HR1F0trX2RpIPACCAlwDMIzlfzJLko2k2PDMHAMMB3EXyCSUxb6njWk9yXwpzXQPgqao51MCuWL2syMT2AdggCgHwNoDpJOtJjleLiAC82S2x+QPAM0lZYMUA4N14wFKf1zXpAEwgOcpae05dXd3hKRja3QA+CyxiF4AXrLVnmSwCmoXJGi+z3OtIvh8fatDkaG6a+N8vYLcMLODvnYSjTAck5gHYqxaxX0iNc+5qkwUwz2ZEYL6JMrMkkKVE8mWSfwfyv5Ulpz5Faght4nxJTvLeDy2RcdaqrO8AbNTlON4YM6hQp45SNiN66XRbSf5exPHK97f2JMt7f4K19h6SMwGsDZZbvmtuXiWwnxUQDH6wVI4B1JHMyV8hPfo3zhu2h1Uh7/1RAEZrmF6VJzwLu1zinGsEcFUURecDmBgfybPWPpQZBRTBoHjnGMAHelxOTHl3N84hrHEpAC8krVC0Ivmwtl/d706wVEiqW4CPrBaf4Zy7PSlFlhpCHJIr5gRLPAgVR40XrbX3ATixFzVKkbWh35YAukpWPwhLlDNDafrKk1UWKWP7vjfjkGURHKN5o78V0KGaFw6wCMAd3vvDihyuag0otRRPakscwiBlpWvjPYa8B6nYRwqQiarHblcWGK/j9bJ9Zq19REIYgPsBWJKfhF5dI0GPYbAQSN4W7FF2WpFzbmShxh197QTlrLCk0LIkisR+8fJtpR6nlUjQLQ8RIjSxxwoSEzhB3X6+l+STcolDkv27Egd5mcbp10m+p+xvhrA17/1xpcgEcGWwnR6TqJzwhiSd90qnsLHU5Eg+pjWBjQXy/v0APgJwp6lgqFQHF58i3yacIJUiAayIzV1S4wIT3qRV2RkAnpUsr9uJDrGaUX062/+GtfkaIuOUe7rE+9TCnHMj8/BymfA7AB4vlL7qsZRJ+qpLbBWLrbVXmD6C1BT0zZG9sc+QWoP4mHLstkxwzj2YNl9XRTQHFnFAlVfyEZkCL1zMjKmwKmBOpoos3vuhmqR0prtqnm29KWWrzJZYubHMciq37HDOnd7tae3RfYCaNCVz4QYA/gyW5cd9ubzKDi2AzA7IjaSq06y1xxfZUZZ0eHM4cUltTbXCOXe5prQHYzSA5/SsvxRHaoT4aFVoU9BuaX9Glj6HsrSD+UEPl7xEOdocqnBdFvG8vhm6WcPo1wBeAXBNpcdn/i/4F3TOl9WTFbqaAAAAAElFTkSuQmCC" alt="get-cash" altura="5px" largura="5px">
+                    <p class="menutexti"><strong>Sacar</strong></p>
+                </div>
+                <div class="div12" id="btnTransferir">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAYAAAAeP4ixAAAACXBIWXMAAAsTAAALEwEAmpwYAAABNklEQVR4nO3YoUoEURSH8fMQgoLVokFs+gj6DGK2CMqyjP/vJJtBjRosiskkmASfREE0WAQVtmgdGdyBZV2bOPdc7gen3XB+4Q4zY5ZQ/X5/BrgB7iXtWNQknQB1O5L2LWLAxSgkLAZYkPSeBcbdl4C3CZhDi5YXTKJ5wUTGSNoAXscPRRm1j2bgs+tl/gQj6SMXyLqkl9CI6JcdOLAoeUEkkhdEInkOCElzWXxYSToNj2gCjsIjmnq93hRwNfwdtNX1PqV/C9iW9CDp1t1nLWLA3thFPLPoCL7n0jJADIBFi46QtGxRoiASiYJIJDJG1EHmyd3XoiPq4TznA2mKjJH0KGnV2iTtTjg4cPcVi5YKJtFUMImmnDD88upSVdW8ZYI5t4jxE3NsUQM2Jd0B18B01/uM9gX8/OoiTx15NAAAAABJRU5ErkJggg==" alt="data-in-both-directions" altura="1px" largura="1px">
+                    <p class="menutext"><strong>Transferir</strong></p>
+                </div>
+                <div class="div12" id="btnHistorico">
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAAAsTAAALEwEAmpwYAAABm0lEQVR4nO1Z20rDQBCNqFXB3+sv9K0PAavnROlUsH6UPqn9BkXtV1ihD0aUwbQsodkmzdaUdg7My15mzpnMLmE2igwGQ22IyEGSJD0AYwDfJH8Wmc5la850T7QJaLfb+yTvi0h7xNzp3qb5RyRRlfzMkiTpNc0/AvDiEup0OodFa3WO5Lkj4vlfSMZxfALgWuuXZFqUURE5XeZL13i+SprFGGjMkORHJev6QkRaHvKtsiUHYCQix7UFaOZXrfEA1g8hYOyrcc0SgMcVyD3kM5w/IwDeagtwa76oPLrd7hHJKw0I4MtTFjr3CuCyyJf8ldn8TIQQMCdQ21kTMWkCqoMmwIEJWAE0ASWdkbwl+QlgmB8HMC3xuzDN710WszJ8zgBMsrkPZ3jPGS/zzzNpUsAwI3uzYHzzv8C6QBOwKwJotxDtFtrtM7Au0AQ4sFuIdgvVw1afgXWBJmDLBKQzZ77OcyhI6Nai29xd1j6vC8m130M1dwdl7/SNbK/HFR44AttTkAcOhTrSbJB89z0xBbA0i9EPRt5g2HL8ArWWTn/0g4kBAAAAAElFTkSuQmCC" alt="clipboard-list--v3" altura="20px" largura="20px">
+                    <p class="menutext"><strong>Histórico</strong></p>
+                </div>
+
+            </div>
+            <div id="resumo" class="tela">
+                <div class="div3">
+                    <div class="lado">
+                        <div id="Mostrar" class="saldoDisponivel">
+                            <p id="disponivel" class="disponivel"><strong>Saldo disponível</strong></p>
+                            <h1 id="dinheiro" class="dinheiro"><strong></strong></h1>
+                        </div>
+                        <div id="dados" class="dados">
+                            <p id="disponivel" class="disponivel"><strong>Dados do Títular</strong></p>
+                            <p id="nomeTitular" class="dadosTitular"></p>
+                            <p id="numeroTitular" class="dadosTitular"></p>
+                        </div>
+                    </div>
+                    <div id="tabela" class="tabela">
+                        <table border="1">
+                            <thead>
+                                <tr>
+                                    <th>Titular</th>
+                                    <th>Saldo</th>
+                                </tr>
+                            </thead>
+                            <tbody id="listaUsuarios">
+
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div id="depositar" class="tela">
+                <div class="div4">
+
+                    <div class="depositoContainer">
+
+                        <div class="formDeposito">
+                            <h2 class="titulo2"><strong>Depositar</strong></h2>
+                            <p>Valor</p>
+                            <input id="ValorDeposito" class="deposito"type="number" placeholder="EX: 500,00">
+                            <p id="erroDeposito" class="erro"></p>
+                            
+                            <button id="botaoDeposito">Depositar</button>
+                            
+                        </div>
+                        
+                    
+                        <div id="MostrarDeposito" class="saldoDeposito">
+                            <p class="disponivel"><strong>Saldo disponível</strong></p>
+                            <h1 id="dinheiroDeposito" class="dinheiro"><strong></strong></h1>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+       
+    
+
+            <div id="sacar" class="tela">
+                    <div class="div4">
+
+                    <div class="depositoContainer">
+
+                        <div class="formDeposito">
+                            <h2 class="titulo2"><strong>Sacar</strong></h2>
+                            <p>Valor</p>
+                            <input id="ValorSacar" class="deposito"type="number" placeholder="EX: 500,00">
+                            <p id="erroSacar" class="erro"></p>
+                            
+                            <button id="botaoSacar">Sacar</button>
+                            
+                        </div>
+                        
+                    
+                        <div id="MostrarDeposito" class="saldoDeposito">
+                            <p class="disponivel"><strong>Saldo disponível</strong></p>
+                            <h1 id="dinheiroSacar" class="dinheiro"><strong></strong></h1>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="transferir" class="tela">
+                <div class="div33">
+                    <div class="text">
+                        <h2 class="titulo2"><strong>Transferir</strong></h2>
+                        <p>Número da conta do destinatário</p>
+                        <input class="input" id="numeroTransferir" type="number" placeholder="EX: 1001">
+                        <p id="erroNumero" class="erro"></p>
+
+                        <p>Senha da sua conta</p>
+                        <input class="input" id="senhaTransferir" type="number" placeholder="EX: Digite sua senha">
+                        <p id="erroSenha" class="erro"></p>
+
+                        <p>Valor</p>
+                        <input class="input" id="Valor" type="number" placeholder="EX: 500,00">
+                        <p id="erroValor" class="erro"></p>
+
+                        <div class="button1">
+                            <button id="botao">Enviar</button>
+                        </div>
+                    
+                    </div>
+                </div>
+            </div>
+
+            <div id="historico" class="tela">
+                <div class="div3">
+                    <div id="Historico" class="tabela">
+                        <table border="1">
+                            <thead>
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Tipo</th>
+                                    <th>Valor</th>
+                                    <th>Destinário</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tabelaHistorico">
+
+                            </tbody>
+                        </table>
+                    </div>
+                 <p></p>
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+    <script>
+        let historico = JSON.parse(localStorage.getItem("historico")) || [];
+        // Dizer bem-vido para o usuario
+        const usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
+        const usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+        const bemVindo = document.querySelector("#bemVindo");
+    
+        bemVindo.textContent = `Bem-vindo, ${usuarioLogado.nome}!`;
+
+        // Mostrar para o usuario o saldo disponivel
+        const dinheiro = document.querySelector("#dinheiro");
+        dinheiro.textContent = `R$ ${usuarioLogado.saldo.toFixed(2).replace(".", ",")}`;
+
+        function atualizarTela() {
+            const dinheiro = document.querySelector("#dinheiro");
+            dinheiro.textContent = `R$ ${usuarioLogado.saldo.toFixed(2).replace(".", ",")}`;
+        }
+
+        //Mostrar os dados do titular ao usuario
+        const nomeTitular = document.querySelector("#nomeTitular");
+        const numeroTitular = document.querySelector("#numeroTitular");
+
+        nomeTitular.textContent = `Titular: ${usuarioLogado.nome}`;
+        numeroTitular.textContent = `Número: ${usuarioLogado.numero}`;
+
+        //Mostrar todos os usuários cadastrados no banco
+
+        let linhas = "";
+        const listaUsuarios = document.querySelector("#listaUsuarios");
+        usuarios.forEach(usuario => {
+            linhas += `
+                <tr>
+                    <td>${usuario.nome}</td>
+                    <td>${Number(usuario.saldo).toFixed(2).replace(".", ",")}</td>
+                </tr>`;
+        });
+
+        listaUsuarios.innerHTML = linhas;
+
+
+
+        // O funcionamento do menu e das divs
+        const telas = document.querySelectorAll(".tela");
+
+        function mostrarTela(id){
+
+            telas.forEach(function(tela){
+                tela.style.display = "none";
+            });
+
+            document.getElementById(id).style.display = "block";
+
+        }
+        document.getElementById("btnResumo").addEventListener("click", function(){
+
+            mostrarTela("resumo");
+
+        });
+
+        document.getElementById("btnDepositar").addEventListener("click", function(){
+
+            mostrarTela("depositar");
+
+        });
+
+        document.getElementById("btnSacar").addEventListener("click", function(){
+
+            mostrarTela("sacar");
+
+        });
+
+        document.getElementById("btnTransferir").addEventListener("click", function(){
+
+            mostrarTela("transferir");
+
+        });
+
+        document.getElementById("btnHistorico").addEventListener("click", function(){
+
+            mostrarTela("historico");
+
+        });
+        mostrarTela("resumo");
+
+        //Funcionamento da parte de Deposito
+
+        const ValorDeposito = document.querySelector("#ValorDeposito");
+        const botaoDeposito = document.querySelector("#botaoDeposito");
+        const erroDeposito = document.querySelector("#erroDeposito");
+        dinheiroDeposito.textContent = `R$ ${usuarioLogado.saldo.toFixed(2).replace(".", ",")}`;
+        botaoDeposito.addEventListener("click", () => {
+
+            erroDeposito.textContent = "";
+
+            const valorDeposito = Number(ValorDeposito.value);
+
+            // Verifica se o valor foi preenchido
+            if (ValorDeposito.value === "") {
+                erroDeposito.textContent = "Digite um valor.";
+                return;
+            }
+
+            // Verifica se o valor é válido
+            if (valorDeposito <= 0 || isNaN(valorDeposito)) {
+                erroDeposito.textContent = "Digite um valor válido.";
+                return;
+            }
+
+            // Atualiza o saldo do usuário logado
+            usuarioLogado.saldo += valorDeposito;
+            historico.push({
+                data: new Date().toLocaleString(),
+                tipo: "Depósito",
+                valor: valorDeposito,
+                destinatario: "-"
+            });
+
+            // Atualiza o usuário dentro do vetor
+            const indice = usuarios.findIndex(usuario => {
+                return usuario.numero === usuarioLogado.numero;
+            });
+
+            usuarios[indice] = usuarioLogado;
+
+            // Salva no Local Storage
+            localStorage.setItem("usuarios", JSON.stringify(usuarios));
+            localStorage.setItem("usuarioLogado", JSON.stringify(usuarioLogado));
+
+            // Atualiza o saldo na tela
+            dinheiro.textContent = `R$ ${usuarioLogado.saldo.toFixed(2).replace(".", ",")}`;
+
+            // Atualiza a tabela
+            let linhas = "";
+
+            usuarios.forEach(usuario => {
+            linhas += `
+                <tr>
+                    <td>${usuario.nome}</td>
+                    <td>${Number(usuario.saldo).toFixed(2).replace(".", ",")}</td>
+                </tr>`;
+            });
+
+            listaUsuarios.innerHTML = linhas;
+
+            ValorDeposito.value = "";
+
+            alert("Depósito realizado com sucesso!");
+
+            
+
+            localStorage.setItem("historico", JSON.stringify(historico));
+
+        });
+
+
+        //Funcionamento da parte de SAQUE
+        const ValorSacar = document.querySelector("#ValorSacar");
+        const botaoSacar = document.querySelector("#botaoSacar");
+        const erroSacar = document.querySelector("#erroSacar");
+        dinheiroSacar.textContent = `R$ ${usuarioLogado.saldo.toFixed(2).replace(".", ",")}`;
+        botaoSacar.addEventListener("click", () => {
+
+            erroSacar.textContent = "";
+
+            const valorSacar = Number(ValorSacar.value);
+
+            // Verifica se o valor foi preenchido
+            if (ValorSacar.value === "") {
+                erroSacar.textContent = "Digite um valor.";
+                return;
+            }
+
+            // Verifica se o valor é válido
+            if (valorSacar <= 0 || isNaN(valorSacar)) {
+                erroSacar.textContent = "Digite um valor válido.";
+                return;
+            }
+
+            // Atualiza o saldo do usuário logado
+            usuarioLogado.saldo -= valorSacar;
+
+            historico.push({
+                data: new Date().toLocaleString(),
+                tipo: "Saldo",
+                valor: valorSacar,
+                destinatario: "-"
+            });
+
+            localStorage.setItem("historico", JSON.stringify(historico));
+            atualizarHistorico();
+
+            // Atualiza o usuário dentro do vetor
+            const indice = usuarios.findIndex(usuario => {
+                return usuario.numero === usuarioLogado.numero;
+            });
+
+            usuarios[indice] = usuarioLogado;
+
+            // Salva no Local Storage
+            localStorage.setItem("usuarios", JSON.stringify(usuarios));
+            localStorage.setItem("usuarioLogado", JSON.stringify(usuarioLogado));
+
+            // Atualiza o saldo na tela
+            dinheiro.textContent = `R$ ${usuarioLogado.saldo.toFixed(2).replace(".", ",")}`;
+
+            // Atualiza a tabela
+            let linhas = "";
+
+            usuarios.forEach(usuario => {
+            linhas += `
+                <tr>
+                    <td>${usuario.nome}</td>
+                    <td>${Number(usuario.saldo).toFixed(2).replace(".", ",")}</td>
+                </tr>`;
+            });
+
+            listaUsuarios.innerHTML = linhas;
+
+            ValorSacar.value = "";
+
+            alert("Saque realizado com sucesso!");
+
+        });
+        
+        //FUncionamento da parte de TRANSFERIR
+
+        const senhaTransferir = document.querySelector("#senhaTransferir");
+        const numeroTransferir = document.querySelector("#numeroTransferir");
+        const valor = document.querySelector("#Valor");
+
+        const botao = document.querySelector("#botao");
+        const erroNumero = document.querySelector("#erroNumero");
+        const erroSenha = document.querySelector("#erroSenha");
+        const erroValor = document.querySelector("#erroValor");
+
+        botao.addEventListener("click", () =>{
+            // Limpa as mensagens de erro
+            erroNumero.textContent = "";
+            erroSenha.textContent = "";
+
+            const numero = Number(numeroTransferir.value);
+            const senha = Number(senhaTransferir.value);
+            const Valor = Number(valor.value);
+
+            // Verifica se o número da conta foi preenchido
+            if (numeroTransferir.value === "") {
+                erroNumero.textContent = "Digite o número da conta.";
+                return;
+            }
+
+            // Verifica se a senha foi preenchida
+            if (senha === "") {
+                erroSenha.textContent = "Digite a senha.";
+                return;
+            }
+
+            // Verifica se o saldo foi preenchido
+            if (valor.value === "") {
+                erroValor.textContent = "Digite o saldo inicial.";
+                return;
+            }
+            // Verifica se o número da conta existe
+            const numeroExiste = usuarios.find(usuario => {
+                return usuario.numero === numero;
+            });
+
+            if (!numeroExiste) {
+                erroNumero.textContent = "Não existe destinatário com esse número de conta";
+                return;
+            }
+            if(senha !== usuarioLogado.senha){
+                erroSenha.textContent = "Senha incorreta";
+                return;
+            }
+            if (numero === usuarioLogado.numero) {
+                erroNumero.textContent = "Você não pode transferir para a própria conta.";
+                return;
+            }
+            if (Valor <= 0 || isNaN(Valor)) {
+                erroValor.textContent = "Digite um valor válido.";
+                return;
+            }
+            if (Valor > usuarioLogado.saldo) {
+                erroValor.textContent = "Saldo insuficiente.";
+                return;
+            }
+            usuarioLogado.saldo -= Valor;
+            numeroExiste.saldo += Valor;
+            historico.push({
+                data: new Date().toLocaleString(),
+                tipo: "Transferência",
+                valor: Valor,
+                destinatario: numeroExiste.nome
+            });
+
+            localStorage.setItem("historico", JSON.stringify(historico));
+            atualizarHistorico();
+
+            // Atualiza o usuário logado dentro do vetor
+            const indice = usuarios.findIndex(usuario => {
+                return usuario.numero === usuarioLogado.numero;
+            });
+
+            usuarios[indice] = usuarioLogado;
+
+            // Salva tudo
+            localStorage.setItem("usuarios", JSON.stringify(usuarios));
+            localStorage.setItem("usuarioLogado", JSON.stringify(usuarioLogado));
+
+            // Atualiza o saldo na tela
+            atualizarTela();
+
+            // Atualiza a tabela
+            let linhas = "";
+
+            usuarios.forEach(usuario => {
+                linhas += `
+                    <tr>
+                        <td>${usuario.nome}</td>
+                        <td>${Number(usuarioLogado.saldo).toFixed(2).replace(".", ",")}</td>
+                    </tr>`;
+            });
+
+            listaUsuarios.innerHTML = linhas;
+
+            alert("Transferência realizada com sucesso!");
+        })
+
+
+        //Funcionamento do Histórico
+        const Historico = document.querySelector("#Historico");
+        const tabelaHistorico = document.querySelector("#tabelaHistorico");
+        function atualizarHistorico() {
+
+            tabelaHistorico.innerHTML = "";
+
+            historico.forEach(item => {
+
+            tabelaHistorico.innerHTML += `
+                <tr>
+                    <td>${item.data}</td>
+                    <td>${item.tipo}</td>
+                    <td>R$ ${Number(item.valor).toFixed(2).replace(".", ",")}</td>
+                    <td>${item.destinatario}</td>
+                </tr>
+                `;
+
+            });
+        }
+        atualizarHistorico();
+
+              
+
+    </script>
+
+</body>
+</html>

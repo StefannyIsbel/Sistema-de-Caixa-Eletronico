@@ -1,0 +1,338 @@
+body{
+    margin: 0;
+    font-family: "Oswald", sans-serif;
+}
+
+.corpoCompleto{
+    background-color: #F5F7FA;
+    min-height: 100vh;
+    display: flex;
+    
+    display: flex;
+    flex-direction: column;
+}
+.iimg{
+    height: 80px;
+    width: 80px;
+    margin-top: 0px;
+    margin-left: 20px;
+    border-radius: 50px;
+}
+
+.cabeçalho{
+    background-color:rgb(90, 156, 112);
+    width: 1550px;
+    height: 100px;
+    display: flex;
+    
+    gap: 20px;
+}
+.cabeçalho img{
+    width: 100px;
+    height: 100px;
+}
+.titulo1{
+    color: white;
+}
+.voltar{
+    margin-top: 20px;
+    margin-left: 50px;
+    
+}
+.text2{
+    font-size: 20px;
+    color: white;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.tit{
+    margin-top: 10px;
+}
+.bem{
+    margin-top: 15px;
+    margin-left: 650px;
+}
+.bemVindo{
+    color: white;
+    font-size: 20px;
+}
+.div3{
+    background-color: white;
+    width: 800px;
+    height: 650px;
+    border-radius: 25px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding-top: 20px;
+}
+.div4{
+    background-color: white;
+    width: 800px;
+    height: 400px;
+    border-radius: 25px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding-top: 20px;
+    margin-top: 50px;
+}
+.todo{
+    display: flex;
+    gap: 20px;
+}
+.menu{
+    background-color: rgb(255, 255, 255);
+    width: 300px;
+    height: 700px;
+}
+.div11{
+    margin-left: 50px;
+    margin-top: 50px;
+    display: flex;
+    cursor: pointer;
+}
+.menutext{
+    color: #797979;
+    margin-left: 15px;
+    font-size: 18px;
+}
+
+.div12{
+    margin-left: 40px;
+    margin-top: 50px;
+    display: flex;
+    cursor: pointer;
+}
+.menutexti{
+    color: #797979;
+    margin-left: 15px;
+    margin-top: 30px;
+    font-size: 18px;
+}
+.imgmenu{
+    width: 10px;
+    height: 10px;
+}
+.tela{
+    display: none;
+    margin-top: 20px;
+    margin-left: 200px;
+}
+
+#resumo{
+    display: block;
+}
+
+.saldoDisponivel{
+    background-color: rgb(90, 156, 112) ;
+    border-radius: 20%;
+    margin-top: 20px;
+    margin-left: 50px;
+    width: 300px;
+    height: 200px;
+    padding-top: 30px;
+}
+.saldoDeposito{
+    background-color: rgb(90, 156, 112) ;
+    border-radius: 20%;
+    margin-top: 40px;
+    margin-left: 50px;
+    width: 300px;
+    height: 200px;
+    padding-top: 30px;
+}
+.disponivel{
+    color:white;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+.dinheiro{
+    color:white;
+    font-size: 40px;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+.dados{
+    background-color:  rgb(90, 156, 112);
+    border-radius: 20%;
+    margin-top: 20px;
+    margin-left: 50px;
+    width: 300px;
+    height: 200px;
+    padding-top: 30px;
+}
+.dadosTitular{
+    color:white;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+.lado{
+    display: flex;
+}
+.tabela{
+    margin-left: 10px;
+    margin-top: 20px;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+thead{
+    background-color: rgb(90,156,112);
+    color: white;
+}
+
+th{
+    padding: 15px;
+    text-align: center;
+}
+
+td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+tbody tr:hover{
+    background-color: #F3F4F6;
+}
+
+tbody tr:last-child td{
+    border-bottom: none;
+}
+.text{
+    margin-left: 40px;
+    margin-top: 0px;
+}
+
+.depositoContainer{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.formDeposito{
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+    margin-top: 0px;
+    padding-top: 30px;
+}
+.input{
+    width: 380px;
+    height: 40px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+
+    padding-left: 12px;
+
+    font-size: 18px;
+    font-family: "Oswald", sans-serif;
+
+    outline: none;
+}
+.deposito{
+    width: 280px;
+    height: 40px;
+
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+
+    padding-left: 12px;
+
+    font-size: 18px;
+    font-family: "Oswald", sans-serif;
+
+    outline: none;
+}
+.botao1{
+    margin-top: 50px;
+}
+#botaoDeposito{
+    width: 300px;
+    height: 50px;
+
+    background-color:rgb(90, 156, 112);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+#botaoSacar{
+    width: 300px;
+    height: 50px;
+
+    background-color:rgb(90, 156, 112);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+#botao{
+    width: 400px;
+    height: 50px;
+
+    background-color:rgb(90, 156, 112);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-family: "Oswald", sans-serif;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#botao:hover{
+    background-color: rgb(90, 156, 112);
+}
+
+.button1{
+    margin-top: 30px;
+}
+.div33{
+    background-color: white;
+    width: 550px;
+    height: 500px;
+    border-radius: 25px;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding-top: 30px;
+    padding-left: 30px;
+    margin-top: 30px;
+    margin-left: 50px;
+}
+.erro{
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
